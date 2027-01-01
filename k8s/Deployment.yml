@@ -16,4 +16,4 @@ spec:
         - name: c1
           image: wisecow-1.0
           ports:
-            containerPort: 4499
+            - containerPort: 4499

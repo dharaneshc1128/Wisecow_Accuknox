@@ -5,5 +5,6 @@ RUN apt-get update && \
     rm -rf /var/lib/apt/lists/*
 COPY wisecow.sh .
 RUN chmod +x wisecow.sh
+ENV PATH="/usr/games:/usr/bin:/bin:${PATH}"
 EXPOSE 4499
 CMD ["./wisecow.sh"]

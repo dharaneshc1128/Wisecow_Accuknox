@@ -3,4 +3,5 @@ this is to test github web hook
 test-1 -> failed
 test-2 -> failed
 test-3 -> passed
-test-4 -> in progress
+test-4 -> failed
+test-5 -> in progress

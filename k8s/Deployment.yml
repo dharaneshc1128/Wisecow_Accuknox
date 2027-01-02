@@ -15,6 +15,7 @@ spec:
       containers:
         - name: c1
           image: wisecow-1.0
+          imagePullPolicy: Never
           ports:
             - containerPort: 4499
 
